@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MR BUILDERS | Luxury Construction & Civil Engineering in Gudur</title>
+  <meta name="description" content="MR BUILDERS in Narasinga Rao Peta, Gudur (524101) — Premium residential villas, commercial complexes, architectural planning, online estimates, and turnkey construction with skilled labour." />
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Three.js for 3D Architectural Hero -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Cinzel', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            ivory: '#FAF8F5',
+            sand: '#F2ECE1',
+            bronze: '#1E1B18',
+            charcoal: '#2C2723',
+            gold: {
+              400: '#D4AF37',
+              500: '#B88928',
+              600: '#9A6F1B',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF8F5;
+      color: #1E1B18;
+      overflow-x: hidden;
+    }
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #9A6F1B 0%, #D4AF37 50%, #8A6114 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .gold-btn {
+      background: linear-gradient(135deg, #B88928 0%, #D4AF37 50%, #9A6F1B 100%);
+      transition: all 0.3s ease;
+    }
+    .gold-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px -6px rgba(184, 137, 40, 0.45);
+    }
+    .luxury-card {
+      background: #FFFFFF;
+      border: 1px solid rgba(184, 137, 40, 0.22);
+      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .luxury-card:hover {
+      transform: translateY(-6px);
+      border-color: #B88928;
+      box-shadow: 0 20px 40px -15px rgba(30, 27, 24, 0.12);
+    }
+    #hero-canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+      cursor: grab;
+    }
+    #hero-canvas:active {
+      cursor: grabbing;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-gold-500 selection:text-white">
+
+  <!-- Top Info Bar -->
+  <div class="bg-bronze text-ivory/90 text-xs py-2.5 px-4 border-b border-gold-500/20">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-4">
+        <span><i class="fa-solid fa-location-dot text-gold-400 mr-1.5"></i>2/92, Narasinga Rao Peta, Gudur 524101</span>
+        <span class="hidden md:inline text-ivory/40">|</span>
+        <span class="hidden md:inline"><i class="fa-regular fa-clock text-gold-400 mr-1.5"></i>Mon–Sat: 8:00 AM – 8:30 PM (Sun Closed)</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="tel:+918331088333" class="hover:text-gold-400 transition font-medium">
+          <i class="fa-solid fa-phone text-gold-400 mr-1.5"></i>+91 83310 88333
+        </a>
+        <a href="https://maps.app.goo.gl/im7v8EgL71YZuCdc9?g_st=ac" target="_blank" rel="noopener" class="text-gold-400 hover:underline font-semibold">
+          Google Maps <i class="fa-solid fa-arrow-up-right-from-square text-[10px] ml-0.5"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-50 bg-ivory/95 backdrop-blur-md border-b border-gold-500/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-lg bg-bronze border border-gold-400/60 flex items-center justify-center shadow-md">
+          <span class="font-display text-gold-400 font-bold text-xl tracking-wider">MR</span>
+        </div>
+        <div>
+          <span class="font-display text-xl sm:text-2xl font-bold tracking-wider text-bronze block leading-none">MR BUILDERS</span>
+          <span class="text-[10px] uppercase tracking-[0.25em] text-gold-600 font-semibold block mt-1">Gudur • Civil & Turnkey</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden lg:flex items-center gap-8 text-sm font-semibold text-charcoal">
+        <a href="#home" class="hover:text-gold-600 transition">Home</a>
+        <a href="#about" class="hover:text-gold-600 transition">About Us</a>
+        <a href="#services" class="hover:text-gold-600 transition">Services</a>
+        <a href="#projects" class="hover:text-gold-600 transition">Showcase</a>
+        <a href="#estimator" class="hover:text-gold-600 transition">Online Estimate</a>
+        <a href="#contact" class="hover:text-gold-600 transition">Location</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="https://wa.me/918331088333?text=Hello%20MR%20BUILDERS%2C%20I%20would%20like%20an%20estimate%20for%20my%20construction%20project%20in%20Gudur." target="_blank" rel="noopener" class="gold-btn text-white text-xs sm:text-sm font-bold px-4 sm:px-5 py-2.5 rounded-lg shadow flex items-center gap-2">
+          <i class="fa-brands fa-whatsapp text-base"></i>
+          <span>Free Estimate</span>
+        </a>
+        <button id="mobile-menu-btn" aria-label="Open menu" class="lg:hidden w-10 h-10 rounded-lg border border-gold-500/30 flex items-center justify-center text-bronze">
+          <i class="fa-solid fa-bars text-lg"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-ivory border-b border-gold-500/20 px-6 py-4 space-y-3 text-sm font-semibold">
+      <a href="#home" class="block py-1.5 hover:text-gold-600">Home</a>
+      <a href="#about" class="block py-1.5 hover:text-gold-600">About Us</a>
+      <a href="#services" class="block py-1.5 hover:text-gold-600">Services</a>
+      <a href="#projects" class="block py-1.5 hover:text-gold-600">Showcase</a>
+      <a href="#estimator" class="block py-1.5 hover:text-gold-600">Online Estimate</a>
+      <a href="#contact" class="block py-1.5 hover:text-gold-600">Location & Hours</a>
+    </div>
+  </header>
+
+  <!-- Hero Section with Interactive 3D Architectural Structure -->
+  <section id="home" class="relative overflow-hidden bg-gradient-to-br from-ivory via-sand/60 to-ivory pt-10 pb-16 lg:py-20 border-b border-gold-500/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 items-center">
+      
+      <!-- Left Content -->
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-gold-500/30 shadow-sm">
+          <span class="w-2 h-2 rounded-full bg-gold-500 animate-pulse"></span>
+          <span class="text-xs font-bold uppercase tracking-widest text-gold-600">Trusted Builders in Narasinga Rao Peta, Gudur</span>
+        </div>
+
+        <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-bronze leading-[1.12]">
+          Crafting Timeless <span class="gold-gradient-text">Landmarks</span> With Precision.
+        </h1>
+
+        <p class="text-base sm:text-lg text-charcoal/85 max-w-2xl leading-relaxed">
+          From bespoke luxury residences to commercial spaces in Gudur & Nellore District, <strong>MR BUILDERS</strong> delivers end-to-end architectural planning, transparent online estimates, and execution backed by dedicated skilled labour.
+        </p>
+
+        <!-- Trust Highlights -->
+        <div class="grid grid-cols-3 gap-3 sm:gap-5 pt-2 max-w-xl">
+          <div class="bg-white/90 border border-gold-500/20 rounded-xl p-3.5 text-center shadow-sm">
+            <div class="font-display text-xl sm:text-2xl font-bold text-gold-600">4.0 ★</div>
+            <div class="text-xs text-charcoal/75 font-medium mt-0.5">Google Rated</div>
+          </div>
+          <div class="bg-white/90 border border-gold-500/20 rounded-xl p-3.5 text-center shadow-sm">
+            <div class="font-display text-xl sm:text-2xl font-bold text-bronze">100%</div>
+            <div class="text-xs text-charcoal/75 font-medium mt-0.5">Skilled Labour</div>
+          </div>
+          <div class="bg-white/90 border border-gold-500/20 rounded-xl p-3.5 text-center shadow-sm">
+            <div class="font-display text-xl sm:text-2xl font-bold text-gold-600">Online</div>
+            <div class="text-xs text-charcoal/75 font-medium mt-0.5">& Onsite Quotes</div>
+          </div>
+        </div>
+
+        <!-- CTA Buttons -->
+        <div class="flex flex-wrap items-center gap-4 pt-2">
+          <a href="#estimator" class="gold-btn text-white font-bold px-7 py-4 rounded-xl shadow-lg flex items-center gap-2.5 text-sm sm:text-base">
+            <i class="fa-solid fa-calculator"></i>
+            <span>Get Instant Cost Estimate</span>
+          </a>
+          <a href="https://maps.app.goo.gl/im7v8EgL71YZuCdc9?g_st=ac" target="_blank" rel="noopener" class="bg-white hover:bg-sand/70 text-bronze border border-gold-500/40 font-bold px-6 py-4 rounded-xl transition flex items-center gap-2.5 text-sm sm:text-base shadow-sm">
+            <i class="fa-solid fa-diamond-turn-right text-gold-600"></i>
+            <span>Visit Office on Maps</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right 3D Architectural Canvas Card -->
+      <div class="lg:col-span-5">
+        <div class="relative rounded-2xl bg-gradient-to-b from-bronze to-[#12100E] border-2 border-gold-500/40 shadow-2xl overflow-hidden h-[390px] sm:h-[450px]">
+          <div class="absolute top-4 left-4 z-10 bg-bronze/80 backdrop-blur-md border border-gold-400/30 px-3 py-1.5 rounded-lg">
+            <span class="text-[11px] font-semibold tracking-wider uppercase text-gold-400">
+              <i class="fa-solid fa-cube mr-1.5"></i>Interactive 3D Elevation
+            </span>
+          </div>
+          <div class="absolute bottom-4 left-4 right-4 z-10 flex items-center justify-between bg-bronze/85 backdrop-blur-md border border-gold-400/25 px-4 py-2.5 rounded-xl text-ivory">
+            <div>
+              <p class="text-xs font-bold text-gold-400">MR BUILDERS Architectural Studio</p>
+              <p class="text-[11px] text-ivory/75">Drag to rotate 3D structural elevation</p>
+            </div>
+            <span class="text-xs bg-gold-500/20 text-gold-400 border border-gold-400/40 px-2.5 py-1 rounded-md font-semibold">Vastu Compliant</span>
+          </div>
+          <canvas id="hero-canvas"></canvas>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About & Why Choose Us -->
+  <section id="about" class="py-16 lg:py-24 bg-white border-b border-gold-500/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-6 relative">
+        <div class="rounded-2xl overflow-hidden shadow-xl border border-gold-500/30">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80" alt="Luxury Residential Villa Construction by MR BUILDERS Gudur" class="w-full h-[380px] object-cover" loading="lazy" />
+        </div>
+        <div class="mt-4 sm:mt-0 sm:absolute sm:-bottom-6 sm:-right-6 bg-bronze text-ivory p-5 rounded-2xl border border-gold-400/40 shadow-xl max-w-xs">
+          <p class="font-display text-gold-400 font-bold text-lg">Skilled Craftsmanship</p>
+          <p class="text-xs text-ivory/85 mt-1 leading-relaxed">
+            Recognized by Gudur clients for our experienced, disciplined workforce and on-schedule structural delivery.
+          </p>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6 space-y-5">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">About MR BUILDERS</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-bronze leading-tight">
+          Building Trust Across Gudur & West Gudur Rural
+        </h2>
+        <p class="text-charcoal/85 leading-relaxed">
+          Located at <strong>2/92, Narasinga Rao Peta, Gudur</strong>, <strong>MR BUILDERS</strong> combines classical Vastu principles with modern structural engineering. Whether you are planning a dream family home, duplex villa, or commercial complex, we supervise every stage from soil testing to final interior handover.
+        </p>
+
+        <div class="grid sm:grid-cols-2 gap-4 pt-2">
+          <div class="p-4 rounded-xl bg-ivory border border-gold-500/20">
+            <i class="fa-solid fa-helmet-safety text-gold-600 text-xl mb-2"></i>
+            <h3 class="font-bold text-bronze text-sm">Dedicated Skilled Labour</h3>
+            <p class="text-xs text-charcoal/75 mt-1">Experienced masons, bar-benders, and site engineers ensuring superior finish.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-ivory border border-gold-500/20">
+            <i class="fa-solid fa-file-invoice-dollar text-gold-600 text-xl mb-2"></i>
+            <h3 class="font-bold text-bronze text-sm">Online & Onsite Estimates</h3>
+            <p class="text-xs text-charcoal/75 mt-1">Clear BOQ material breakdowns with zero hidden costs before work starts.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-ivory border border-gold-500/20">
+            <i class="fa-solid fa-compass-drafting text-gold-600 text-xl mb-2"></i>
+            <h3 class="font-bold text-bronze text-sm">100% Vastu & 3D Plans</h3>
+            <p class="text-xs text-charcoal/75 mt-1">Custom floor plans, structural drawings, and realistic 3D front elevations.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-ivory border border-gold-500/20">
+            <i class="fa-solid fa-shield-halved text-gold-600 text-xl mb-2"></i>
+            <h3 class="font-bold text-bronze text-sm">Branded Grade Materials</h3>
+            <p class="text-xs text-charcoal/75 mt-1">Certified primary steel, 53-grade cement, and weather-shield waterproofing.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Services -->
+  <section id="services" class="py-16 lg:py-24 bg-ivory border-b border-gold-500/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">Our Expertise</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-bronze mt-2">Comprehensive Construction Solutions</h2>
+        <p class="text-sm sm:text-base text-charcoal/80 mt-3">
+          Tailored civil contracting, turnkey packages, and architectural execution across Gudur and Nellore district.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
+        <!-- Service 1 -->
+        <div class="luxury-card rounded-2xl p-7">
+          <div class="w-12 h-12 rounded-xl bg-sand flex items-center justify-center text-gold-600 text-xl mb-5 border border-gold-500/25">
+            <i class="fa-solid fa-house-chimney"></i>
+          </div>
+          <h3 class="font-display text-xl font-bold text-bronze">Turnkey Residential Villas</h3>
+          <p class="text-sm text-charcoal/80 mt-2.5 leading-relaxed">
+            Complete G+1, G+2, and duplex independent house construction from foundation excavation to keys-in-hand completion.
+          </p>
+          <ul class="mt-4 space-y-1.5 text-xs font-medium text-charcoal/85">
+            <li><i class="fa-solid fa-check text-gold-600 mr-2"></i>Material + Labour Turnkey Contracts</li>
+            <li><i class="fa-solid fa-check text-gold-600 mr-2"></i>Custom Vastu Floor Layouts</li>
+          </ul>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="luxury-card rounded-2xl p-7">
+          <div class="w-12 h-12 rounded-xl bg-sand flex items-center justify-center text-gold-600 text-xl mb-5 border border-gold-500/25">
+            <i class="fa-solid fa-building"></i>
+          </div>
+          <h3 class="font-display text-xl font-bold text-bronze">Commercial & Retail Complexes</h3>
+          <p class="text-sm text-charcoal/80 mt-2.5 leading-relaxed">
+            High-load RCC framed commercial buildings, showrooms, clinics, and office spaces built for long-term durability.
+          </p>
+          <ul class="mt-4 space-y-1.5 text-xs font-medium text-charcoal/85">
+            <li><i class="fa-solid fa-check text-gold-600 mr-2"></i>Heavy Structural Engineering</li>
+            <li><i class="fa-solid fa-check text-gold-600 mr-2"></i>Modern Glass & ACP Facades</li>
+          </ul>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="luxury-card rounded-2xl p-7">
+          <div class="w-12 h-12 rounded-xl bg-sand flex items-center justify-center text-gold-600 text-xl mb-5 border border-gold-500/25">
+            <i class="fa-solid fa-compass-drafting"></i>
+          </div>
+          <h3 class="font-display text-xl font-bold text-bronze">2D Plans & 3D Elevations</h3>
+          <p class="text-sm text-charcoal/80 mt-2.5 leading-relaxed">
+            Municipal approval drawings, structural column layouts, electrical/plumbing plans, and photorealistic 3D exteriors.
+          </p>
+          <ul class="mt-4 space-y-1.5 text-xs font-medium text-charcoal/85">
+            <li><i class="fa-solid fa-check text-gold-600 mr-2"></i>Gudur Municipality Approval Support</li>
+            <li><i class="fa-solid fa-check text-gold-600 mr-2"></i>Day & Night 3D Elevation Views</li>
+          </ul>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="luxury-card rounded-2xl p-7">
+          <div class="w-12 h-12 rounded-xl bg-sand flex items-center justify-center text-gold-600 text-xl mb-5 border border-gold-500/25">
+            <i class="fa-solid fa-trowel-bricks"></i>
+          </div>
+          <h3 class="font-display text-xl font-bold text-bronze">Civil & Labour Contracting</h3>
+          <p class="text-sm text-charcoal/80 mt-2.5 leading-relaxed">
+            Flexible labour-only or stage-wise civil contracting backed by our experienced Gudur masonry and centering teams.
+          </p>
+          <ul class="mt-4 space-y-1.5 text-xs font-medium text-charcoal/85">
+            <li><i class="fa-solid fa-check text-gold-600 mr-2"></i>Strict Daily Site Supervision</li>
+            <li><i class="fa-solid fa-check text-gold-600 mr-2"></i>Zero Material Wastage Control</li>
+          </ul>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="luxury-card rounded-2xl p-7">
+          <div class="w-12 h-12 rounded-xl bg-sand flex items-center justify-center text-gold-600 text-xl mb-5 border border-gold-500/25">
+            <i class="fa-solid fa-couch"></i>
+          </div>
+          <h3 class="font-display text-xl font-bold text-bronze">Luxury Interiors & Elevation</h3>
+          <p class="text-sm text-charcoal/80 mt-2.5 leading-relaxed">
+            Modular kitchens, false ceilings, Italian marble/vitrified flooring, teakwood doors, and exterior textures.
+          </p>
+          <ul class="mt-4 space-y-1.5 text-xs font-medium text-charcoal/85">
+            <li><i class="fa-solid fa-check text-gold-600 mr-2"></i>Bespoke Woodwork & Wardrobes</li>
+            <li><i class="fa-solid fa-check text-gold-600 mr-2"></i>Premium Weatherproof Exterior Paints</li>
+          </ul>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="luxury-card rounded-2xl p-7">
+          <div class="w-12 h-12 rounded-xl bg-sand flex items-center justify-center text-gold-600 text-xl mb-5 border border-gold-500/25">
+            <i class="fa-solid fa-hammer"></i>
+          </div>
+          <h3 class="font-display text-xl font-bold text-bronze">Renovation & Floor Additions</h3>
+          <p class="text-sm text-charcoal/80 mt-2.5 leading-relaxed">
+            Structural strengthening, first/second-floor extensions, terrace waterproofing, and modern home remodeling.
+          </p>
+          <ul class="mt-4 space-y-1.5 text-xs font-medium text-charcoal/85">
+            <li><i class="fa-solid fa-check text-gold-600 mr-2"></i>Load Assessment & Retrofitting</li>
+            <li><i class="fa-solid fa-check text-gold-600 mr-2"></i>Modern Facade Makeover</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Showcase Gallery -->
+  <section id="projects" class="py-16 lg:py-24 bg-white border-b border-gold-500/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">Architectural Portfolio</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-bronze mt-2">Signature Design Standards</h2>
+        </div>
+        <a href="https://wa.me/918331088333?text=Hello%20MR%20BUILDERS%2C%20please%20share%20your%20recent%20completed%20site%20photos%20in%20Gudur." target="_blank" rel="noopener" class="text-sm font-bold text-gold-600 hover:text-bronze transition flex items-center gap-2">
+          <span>Request Completed Site Photos on WhatsApp</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-7">
+        <div class="group rounded-2xl overflow-hidden border border-gold-500/25 bg-ivory shadow-sm">
+          <div class="overflow-hidden h-64">
+            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=900&q=80" alt="Contemporary Duplex Villa Design" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy" />
+          </div>
+          <div class="p-6">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-gold-600">Residential Turnkey</span>
+            <h3 class="font-display text-lg font-bold text-bronze mt-1">Contemporary G+1 Duplex Villa</h3>
+            <p class="text-xs text-charcoal/75 mt-1.5">Cantilevered balcony, warm facade lighting, and 100% East-facing Vastu layout.</p>
+          </div>
+        </div>
+
+        <div class="group rounded-2xl overflow-hidden border border-gold-500/25 bg-ivory shadow-sm">
+          <div class="overflow-hidden h-64">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80" alt="Commercial Building Construction" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy" />
+          </div>
+          <div class="p-6">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-gold-600">Commercial Space</span>
+            <h3 class="font-display text-lg font-bold text-bronze mt-1">Multi-Storey Commercial Complex</h3>
+            <p class="text-xs text-charcoal/75 mt-1.5">High-visibility retail frontage, wide column spans, and durable RCC engineering.</p>
+          </div>
+        </div>
+
+        <div class="group rounded-2xl overflow-hidden border border-gold-500/25 bg-ivory shadow-sm">
+          <div class="overflow-hidden h-64">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" alt="Luxury Interior & Elevation Finishing" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy" />
+          </div>
+          <div class="p-6">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-gold-600">Interiors & Finishing</span>
+            <h3 class="font-display text-lg font-bold text-bronze mt-1">Premium Living & Teakwood Craft</h3>
+            <p class="text-xs text-charcoal/75 mt-1.5">Bespoke false ceilings, natural stone cladding, and high-gloss modular finishes.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Online Cost Estimator (Matches "Online Estimates" Google Business Service) -->
+  <section id="estimator" class="py-16 lg:py-24 bg-bronze text-ivory relative overflow-hidden">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">Online Estimate Tool</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mt-2">Instant Construction Cost Calculator</h2>
+        <p class="text-sm text-ivory/80 mt-2.5">
+          Calculate an approximate budget for your plot in Gudur and send the details directly to <strong>MR BUILDERS</strong> on WhatsApp for an exact site quotation.
+        </p>
+      </div>
+
+      <div class="bg-charcoal/90 border border-gold-400/35 rounded-2xl p-6 sm:p-10 shadow-2xl grid md:grid-cols-12 gap-8 items-center">
+        <div class="md:col-span-7 space-y-5">
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-gold-400 mb-2">1. Built-Up Area (in Sq. Ft.)</label>
+            <input type="number" id="calc-sqft" value="1500" min="300" max="50000" step="50" class="w-full bg-bronze border border-gold-400/40 rounded-xl px-4 py-3 text-white font-semibold focus:outline-none focus:border-gold-400" />
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-gold-400 mb-2">2. Package Specification</label>
+            <select id="calc-package" class="w-full bg-bronze border border-gold-400/40 rounded-xl px-4 py-3 text-white font-semibold focus:outline-none focus:border-gold-400">
+              <option value="1850">Standard Turnkey Package (~₹1,850 / sq.ft)</option>
+              <option value="2250" selected>Premium Luxury Package (~₹2,250 / sq.ft)</option>
+              <option value="2750">Royal Signature Villa Package (~₹2,750 / sq.ft)</option>
+              <option value="450">Labour-Only Civil Contract (~₹450 / sq.ft)</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-gold-400 mb-2">3. Plot Location / Landmark</label>
+            <input type="text" id="calc-location" placeholder="e.g., Narasinga Rao Peta, Gudur" class="w-full bg-bronze border border-gold-400/40 rounded-xl px-4 py-3 text-white placeholder:text-ivory/40 focus:outline-none focus:border-gold-400" />
+          </div>
+        </div>
+
+        <div class="md:col-span-5 bg-bronze border border-gold-400/40 rounded-2xl p-6 text-center space-y-4">
+          <p class="text-xs uppercase tracking-widest text-ivory/70 font-semibold">Estimated Project Budget</p>
+          <div id="calc-result" class="font-display text-3xl sm:text-4xl font-bold text-gold-400">₹33,75,000</div>
+          <p class="text-[11px] text-ivory/65 leading-relaxed">
+            *Indicative estimate based on area & package selection. Final BOQ depends on soil condition, foundation depth, and material selection.
+          </p>
+          <button id="send-estimate-wa" class="w-full gold-btn text-white font-bold py-3.5 px-5 rounded-xl shadow-lg flex items-center justify-center gap-2 text-sm">
+            <i class="fa-brands fa-whatsapp text-lg"></i>
+            <span>Send Estimate to MR BUILDERS</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Location, Hours & Google Maps Section -->
+  <section id="contact" class="py-16 lg:py-24 bg-ivory">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-stretch">
+        
+        <!-- Contact & Hours Card -->
+        <div class="lg:col-span-5 bg-white border border-gold-500/25 rounded-2xl p-7 sm:p-9 shadow-sm flex flex-col justify-between space-y-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">Visit Our Office</span>
+            <h2 class="font-display text-2xl sm:text-3xl font-bold text-bronze mt-1">MR BUILDERS</h2>
+            <p class="text-xs text-gold-600 font-semibold mt-1">Construction & Civil Engineering • Gudur</p>
+
+            <div class="mt-6 space-y-4 text-sm">
+              <div class="flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-lg bg-sand flex items-center justify-center text-gold-600 shrink-0 mt-0.5">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div>
+                  <p class="font-bold text-bronze">Office Address</p>
+                  <p class="text-charcoal/80 mt-0.5">2/92, Narasinga Rao Peta, West Gudur Rural, Andhra Pradesh 524101</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-lg bg-sand flex items-center justify-center text-gold-600 shrink-0 mt-0.5">
+                  <i class="fa-solid fa-phone-volume"></i>
+                </div>
+                <div>
+                  <p class="font-bold text-bronze">Direct Phone & WhatsApp</p>
+                  <a href="tel:+918331088333" class="text-gold-600 font-bold hover:underline block mt-0.5">+91 83310 88333</a>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-lg bg-sand flex items-center justify-center text-gold-600 shrink-0 mt-0.5">
+                  <i class="fa-regular fa-clock"></i>
+                </div>
+                <div class="w-full">
+                  <p class="font-bold text-bronze mb-1">Business Hours</p>
+                  <div class="text-xs text-charcoal/85 space-y-1">
+                    <div class="flex justify-between"><span>Monday:</span><span class="font-semibold">8:00 AM – 8:00 PM</span></div>
+                    <div class="flex justify-between"><span>Tuesday – Friday:</span><span class="font-semibold">8:00 AM – 8:30 PM</span></div>
+                    <div class="flex justify-between"><span>Saturday:</span><span class="font-semibold">8:00 AM – 9:30 PM</span></div>
+                    <div class="flex justify-between text-red-700 font-semibold"><span>Sunday:</span><span>Closed</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3 pt-2">
+            <a href="tel:+918331088333" class="bg-bronze hover:bg-charcoal text-white font-bold py-3 px-4 rounded-xl text-center text-xs sm:text-sm transition flex items-center justify-center gap-2">
+              <i class="fa-solid fa-phone text-gold-400"></i>
+              <span>Call Now</span>
+            </a>
+            <a href="https://maps.app.goo.gl/im7v8EgL71YZuCdc9?g_st=ac" target="_blank" rel="noopener" class="gold-btn text-white font-bold py-3 px-4 rounded-xl text-center text-xs sm:text-sm flex items-center justify-center gap-2">
+              <i class="fa-solid fa-diamond-turn-right"></i>
+              <span>Directions</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Embedded Interactive Map -->
+        <div class="lg:col-span-7 rounded-2xl overflow-hidden border border-gold-500/30 shadow-md min-h-[380px] relative bg-sand">
+          <iframe
+            title="MR BUILDERS Location Map - Narasinga Rao Peta, Gudur"
+            src="https://www.google.com/maps?q=MR+BUILDERS+2%2F92+Narasinga+Rao+Peta+Gudur+Andhra+Pradesh+524101&output=embed"
+            class="w-full h-full min-h-[380px] border-0"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-bronze text-ivory/80 border-t border-gold-500/25 py-10 px-4">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-xs">
+      <div class="text-center md:text-left">
+        <p class="font-display text-base font-bold text-gold-400 tracking-wider">MR BUILDERS</p>
+        <p class="mt-1">2/92, Narasinga Rao Peta, West Gudur Rural, Andhra Pradesh 524101 • +91 83310 88333</p>
+      </div>
+      <div class="text-center md:text-right space-y-1">
+        <p>&copy; <span id="year"></span> MR BUILDERS. All Rights Reserved.</p>
+        <p class="text-ivory/55">Designed & Developed by <span class="text-gold-400 font-semibold">CHAKRI CREATIVE WORKS</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick Action -->
+  <a href="https://wa.me/918331088333?text=Hello%20MR%20BUILDERS%2C%20I%20visited%20your%20website%20and%20want%20to%20discuss%20a%20construction%20project." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-[#25D366] text-white shadow-2xl flex items-center justify-center text-2xl hover:scale-110 transition">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Interactive Scripts (Mobile Menu, Cost Calculator, Three.js 3D Architectural Building) -->
+  <script>
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile Menu Toggle
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Live Cost Estimator
+    const sqftInput = document.getElementById('calc-sqft');
+    const pkgSelect = document.getElementById('calc-package');
+    const locInput = document.getElementById('calc-location');
+    const resultEl = document.getElementById('calc-result');
+    const sendWaBtn = document.getElementById('send-estimate-wa');
+
+    function updateEstimate() {
+      const sqft = Math.max(0, parseFloat(sqftInput.value) || 0);
+      const rate = parseFloat(pkgSelect.value) || 0;
+      const total = sqft * rate;
+      resultEl.textContent = '₹' + total.toLocaleString('en-IN');
+      return { sqft, total, pkgText: pkgSelect.options[pkgSelect.selectedIndex].text };
+    }
+
+    sqftInput.addEventListener('input', updateEstimate);
+    pkgSelect.addEventListener('change', updateEstimate);
+
+    sendWaBtn.addEventListener('click', () => {
+      const { sqft, total, pkgText } = updateEstimate();
+      const loc = locInput.value.trim() || 'Gudur Area';
+      const msg = `Hello MR BUILDERS,\nI used your website Online Cost Estimator:\n• Built-up Area: ${sqft} sq.ft\n• Package: ${pkgText}\n• Location: ${loc}\n• Indicative Estimate: ₹${total.toLocaleString('en-IN')}\n\nPlease share an exact quotation and site visit availability.`;
+      window.open(`https://wa.me/918331088333?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+    });
+
+    // Three.js 3D Luxury Architectural Villa/Tower Model
+    (function init3DModel() {
+      const canvas = document.getElementById('hero-canvas');
+      if (!canvas || typeof THREE === 'undefined') return;
+
+      const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+
+      const scene = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(42, canvas.clientWidth / canvas.clientHeight, 0.1, 100);
+      camera.position.set(7.5, 5.8, 8.8);
+      camera.lookAt(0, 1.8, 0);
+
+      // Lighting
+      const ambientLight = new THREE.AmbientLight(0xffffff, 0.75);
+      scene.add(ambientLight);
+
+      const dirLight = new THREE.DirectionalLight(0xffe6b3, 1.35);
+      dirLight.position.set(8, 14, 10);
+      scene.add(dirLight);
+
+      const rimLight = new THREE.DirectionalLight(0xd4af37, 0.7);
+      rimLight.position.set(-8, 6, -6);
+      scene.add(rimLight);
+
+      // Materials
+      const ivoryMat = new THREE.MeshStandardMaterial({ color: 0xf7f2e7, roughness: 0.35, metalness: 0.08 });
+      const bronzeMat = new THREE.MeshStandardMaterial({ color: 0x2a241f, roughness: 0.45, metalness: 0.3 });
+      const goldMat = new THREE.MeshStandardMaterial({ color: 0xd4af37, roughness: 0.25, metalness: 0.85 });
+      const glassMat = new THREE.MeshStandardMaterial({ color: 0x6ec6ff, roughness: 0.1, metalness: 0.9, transparent: true, opacity: 0.65 });
+
+      const building = new THREE.Group();
+
+      // Base Plinth
+      const plinth = new THREE.Mesh(new THREE.BoxGeometry(5.6, 0.35, 4.6), bronzeMat);
+      plinth.position.y = 0.175;
+      building.add(plinth);
+
+      // Gold Trim Strip
+      const plinthTrim = new THREE.Mesh(new THREE.BoxGeometry(5.7, 0.08, 4.7), goldMat);
+      plinthTrim.position.y = 0.36;
+      building.add(plinthTrim);
+
+      // Ground Floor Mass
+      const groundFloor = new THREE.Mesh(new THREE.BoxGeometry(4.4, 1.4, 3.4), ivoryMat);
+      groundFloor.position.set(-0.2, 1.05, 0);
+      building.add(groundFloor);
+
+      // Ground Floor Panoramic Glass
+      const groundGlass = new THREE.Mesh(new THREE.BoxGeometry(2.2, 0.95, 3.48), glassMat);
+      groundGlass.position.set(0.4, 1.0, 0);
+      building.add(groundGlass);
+
+      // First Floor Cantilevered Volume
+      const firstFloor = new THREE.Mesh(new THREE.BoxGeometry(4.8, 1.35, 3.6), ivoryMat);
+      firstFloor.position.set(0.15, 2.45, 0.1);
+      building.add(firstFloor);
+
+      // Gold Architectural Frame Accent
+      const frameLeft = new THREE.Mesh(new THREE.BoxGeometry(0.14, 1.42, 3.7), goldMat);
+      frameLeft.position.set(-2.22, 2.45, 0.1);
+      building.add(frameLeft);
+
+      const frameTop = new THREE.Mesh(new THREE.BoxGeometry(4.95, 0.14, 3.7), goldMat);
+      frameTop.position.set(0.15, 3.16, 0.1);
+      building.add(frameTop);
+
+      // First Floor Glass
+      const firstGlass = new THREE.Mesh(new THREE.BoxGeometry(2.6, 0.9, 3.66), glassMat);
+      firstGlass.position.set(0.3, 2.45, 0.1);
+      building.add(firstGlass);
+
+      // Penthouse / Terrace Pavilion
+      const topFloor = new THREE.Mesh(new THREE.BoxGeometry(2.6, 1.1, 2.4), bronzeMat);
+      topFloor.position.set(-0.6, 3.72, -0.2);
+      building.add(topFloor);
+
+      const topRoof = new THREE.Mesh(new THREE.BoxGeometry(3.1, 0.12, 2.8), goldMat);
+      topRoof.position.set(-0.5, 4.32, -0.2);
+      building.add(topRoof);
+
+      // Vertical Gold Louvers
+      for (let i = 0; i < 5; i++) {
+        const louver = new THREE.Mesh(new THREE.BoxGeometry(0.06, 2.6, 0.12), goldMat);
+        louver.position.set(-1.7 + i * 0.22, 1.75, 1.85);
+        building.add(louver);
+      }
+
+      scene.add(building);
+
+      // Resize Handler
+      function resizeRenderer() {
+        const parent = canvas.parentElement;
+        const w = parent.clientWidth;
+        const h = parent.clientHeight;
+        renderer.setSize(w, h, false);
+        camera.aspect = w / h;
+        camera.updateProjectionMatrix();
+      }
+      resizeRenderer();
+      window.addEventListener('resize', resizeRenderer);
+
+      // Drag Rotation Interaction
+      let isDragging = false;
+      let prevX = 0;
+      let targetRotY = -0.45;
+
+      canvas.addEventListener('pointerdown', (e) => {
+        isDragging = true;
+        prevX = e.clientX;
+      });
+      window.addEventListener('pointerup', () => { isDragging = false; });
+      window.addEventListener('pointermove', (e) => {
+        if (!isDragging) return;
+        const delta = e.clientX - prevX;
+        prevX = e.clientX;
+        targetRotY += delta * 0.01;
+      });
+
+      function animate() {
+        requestAnimationFrame(animate);
+        if (!isDragging) {
+          targetRotY += 0.0045;
+        }
+        building.rotation.y += (targetRotY - building.rotation.y) * 0.08;
+        renderer.render(scene, camera);
+      }
+      animate();
+    })();
+  </script>
+</body>
+</html>
